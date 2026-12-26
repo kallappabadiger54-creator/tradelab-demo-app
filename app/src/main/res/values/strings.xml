@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">TradeLab</string>
+    <string name="sim_badge">DEMO • LIVE SIM</string>
+    <string name="sim_disclaimer">Simulated market feed for practice only. No real money is involved.</string>
+    <string name="nav_markets">Markets</string>
+    <string name="nav_trade">Trade</string>
+    <string name="nav_portfolio">Portfolio</string>
+    <string name="nav_orders">Orders</string>
+    <string name="cd_app_logo">TradeLab logo</string>
+    <string name="cd_search">Search stocks</string>
+    <string name="cd_reset_account">Reset demo account</string>
+    <string name="cd_toggle_watchlist">Toggle watchlist</string>
+    <string name="cd_toggle_theme">Toggle dark or light theme</string>
+    <string name="cd_hero_banner">Live market simulator banner</string>
+    <string name="cd_empty_portfolio">No open positions illustration</string>
+    <string name="cd_back">Navigate back</string>
+</resources>

@@ -1,0 +1,8 @@
+{
+  "name": "Remix  Demo practice TradeLab",
+  "description": "Live paper trading simulator with ₹1,00,000 demo balance, real-time animated charts, market \u0026 limit orders, watchlist, positions, and P\u0026L analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
